@@ -1,0 +1,542 @@
+{
+  "schemaVersion": "1.0.0",
+  "archiveName": "Music Archive",
+  "tracks": [
+    {
+      "id": "track_c7a32181b2f96fe9",
+      "title": "Apocalypse",
+      "artistIds": [
+        "artist_28e6fdd827d9afec"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
+    },
+    {
+      "id": "track_a82c5a8feefd514f",
+      "title": "Nothing's Gonna Hurt You Baby",
+      "artistIds": [
+        "artist_28e6fdd827d9afec"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/3W7KHojYGgYaoX9ogKO9hU"
+    },
+    {
+      "id": "track_aa736144ef2b5dc1",
+      "title": "Happier Than Ever",
+      "artistIds": [
+        "artist_8108d1fede3e1326"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/4RVwu0g32PAqgUiJoXsdF8"
+    },
+    {
+      "id": "track_b101d787fde93f57",
+      "title": "After Hours",
+      "artistIds": [
+        "artist_e29a4588cebab23c"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2p8IUWQDrpjuFltbdgLOag"
+    },
+    {
+      "id": "track_92caa7cd192f8c46",
+      "title": "Fade Into You",
+      "artistIds": [
+        "artist_65d1d51f0de9ddab"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"
+    },
+    {
+      "id": "track_c2034ac63aa9a360",
+      "title": "Him & I (with Halsey)",
+      "artistIds": [
+        "artist_3d46e758f92a2bb2",
+        "artist_d1582b79535a502e"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/5k38wzpLb15YgncyWdTZE4"
+    },
+    {
+      "id": "track_3d46a624133a0b1d",
+      "title": "ocean eyes",
+      "artistIds": [
+        "artist_8108d1fede3e1326"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2uIX8YMNjGMD7441kqyyNU"
+    },
+    {
+      "id": "track_da7946f11a5613e6",
+      "title": "hate that i made you love me",
+      "artistIds": [
+        "artist_e98f388ce82a82fd"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+    },
+    {
+      "id": "track_f7919dcb009e051f",
+      "title": "Shameless",
+      "artistIds": [
+        "artist_c1ba5272c9680096"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2ogKhhoMClkFXek7ZgxAhN"
+    },
+    {
+      "id": "track_417fe44640c11d87",
+      "title": "Unforgettable",
+      "artistIds": [
+        "artist_22d81defca2b1286",
+        "artist_19137e959336ecc8"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe"
+    },
+    {
+      "id": "track_24be92d7469476af",
+      "title": "Die With A Smile",
+      "artistIds": [
+        "artist_bfe9d3635ea9f370",
+        "artist_24e545485405259b"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ"
+    },
+    {
+      "id": "track_865194b6f3074bf4",
+      "title": "ZakhM",
+      "artistIds": [
+        "artist_f7061bb25b55c31a",
+        "artist_18e73a8b3f286e6a"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/0uqSq5fAKLDtaUTgIV4apz"
+    },
+    {
+      "id": "track_b2fce644a391b8b5",
+      "title": "Love",
+      "artistIds": [
+        "artist_f7061bb25b55c31a",
+        "artist_a7b9773e9a327697"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/7rSUHwuyzRRobf7hf9HHCs"
+    },
+    {
+      "id": "track_5b4c37a24c751149",
+      "title": "Gharibe",
+      "artistIds": [
+        "artist_f7061bb25b55c31a"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2jIwHzLkeXH6QJRhcizlLG"
+    },
+    {
+      "id": "track_2870bfd45b9a7aba",
+      "title": "Khastam",
+      "artistIds": [
+        "artist_b5bce8b764e38a6d",
+        "artist_5e6b65e8f3fcc685"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/3QmYSZE5mYQTSklmQhh4cA"
+    },
+    {
+      "id": "track_3eb2db87df973bc3",
+      "title": "Ghesse",
+      "artistIds": [
+        "artist_b5bce8b764e38a6d"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/6Rr7TXKOgpApHiqD5zlyd6"
+    },
+    {
+      "id": "track_56531814586659c0",
+      "title": "Needed Me",
+      "artistIds": [
+        "artist_cc074998c0e9d799"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/4pAl7FkDMNBsjykPXo91B3"
+    },
+    {
+      "id": "track_fbb7ed9dd69300cb",
+      "title": "Streets",
+      "artistIds": [
+        "artist_15bab85958ea957a"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/60ynsPSSKe6O3sfwRnIBRf"
+    },
+    {
+      "id": "track_4052eafe2d2465cd",
+      "title": "One Of The Girls (with JENNIE, Lily Rose Depp)",
+      "artistIds": [
+        "artist_e29a4588cebab23c",
+        "artist_220ce9b820e3e4e4",
+        "artist_e32bf40e47d5c933"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW"
+    },
+    {
+      "id": "track_6e6fe738b2410048",
+      "title": "Dangerous Woman",
+      "artistIds": [
+        "artist_e98f388ce82a82fd"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/6RUhbFEhrvGISaQ8u2j2JN"
+    },
+    {
+      "id": "track_aea6ed3ea6c9d5f2",
+      "title": "Not My Responsibility",
+      "artistIds": [
+        "artist_8108d1fede3e1326"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/4T2zre0jqstNJ5Gt0WG9lz"
+    },
+    {
+      "id": "track_2c51be792192d932",
+      "title": "Oxytocin",
+      "artistIds": [
+        "artist_8108d1fede3e1326"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/4t2OeILB07eMGTXSUbMPEu"
+    },
+    {
+      "id": "track_5b55b04adf4e57f5",
+      "title": "Softcore",
+      "artistIds": [
+        "artist_53708153752b6666"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2K7xn816oNHJZ0aVqdQsha"
+    },
+    {
+      "id": "track_179236893b90cca4",
+      "title": "Reflections",
+      "artistIds": [
+        "artist_53708153752b6666"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV"
+    },
+    {
+      "id": "track_08c79510b672f2a4",
+      "title": "Sweater Weather",
+      "artistIds": [
+        "artist_53708153752b6666"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"
+    },
+    {
+      "id": "track_f492c64a6e95addf",
+      "title": "I Wanna Be Yours",
+      "artistIds": [
+        "artist_0deb1355273d2383"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n"
+    },
+    {
+      "id": "track_db4b488fcad0374d",
+      "title": "we can't be friends (wait for your love)",
+      "artistIds": [
+        "artist_e98f388ce82a82fd"
+      ],
+      "languageIds": [],
+      "genreIds": [],
+      "moodIds": [],
+      "cover": null,
+      "spotifyUrl": "https://open.spotify.com/track/51ZQ1vr10ffzbwIjDCwqm4"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist_28e6fdd827d9afec",
+      "name": "Cigarettes After Sex",
+      "spotifyUrl": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_8108d1fede3e1326",
+      "name": "Billie Eilish",
+      "spotifyUrl": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_e29a4588cebab23c",
+      "name": "The Weeknd",
+      "spotifyUrl": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_65d1d51f0de9ddab",
+      "name": "Mazzy Star",
+      "spotifyUrl": "https://open.spotify.com/artist/37w38cCSGgKLdayTRjna4W",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_3d46e758f92a2bb2",
+      "name": "G-Eazy",
+      "spotifyUrl": "https://open.spotify.com/artist/02kJSzxNuaWGqwubyUba0Z",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_d1582b79535a502e",
+      "name": "Halsey",
+      "spotifyUrl": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_e98f388ce82a82fd",
+      "name": "Ariana Grande",
+      "spotifyUrl": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_c1ba5272c9680096",
+      "name": "Camila Cabello",
+      "spotifyUrl": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_22d81defca2b1286",
+      "name": "French Montana",
+      "spotifyUrl": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_19137e959336ecc8",
+      "name": "Swae Lee",
+      "spotifyUrl": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_bfe9d3635ea9f370",
+      "name": "Lady Gaga",
+      "spotifyUrl": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_24e545485405259b",
+      "name": "Bruno Mars",
+      "spotifyUrl": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_f7061bb25b55c31a",
+      "name": "HesamTiem",
+      "spotifyUrl": "https://open.spotify.com/artist/6XsyaCX2jJLaS82vJoiiWi",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_18e73a8b3f286e6a",
+      "name": "Shayan Yo",
+      "spotifyUrl": "https://open.spotify.com/artist/1auD6S9qViY72nLUvLrL6a",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_a7b9773e9a327697",
+      "name": "Tiem",
+      "spotifyUrl": "https://open.spotify.com/artist/2ZgLpNVB2qQTifvz3l8xIY",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_b5bce8b764e38a6d",
+      "name": "Sajad Shahi",
+      "spotifyUrl": "https://open.spotify.com/artist/3VzZOmXc8pZRfNxoiliE1A",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_5e6b65e8f3fcc685",
+      "name": "Ashkan Kagan",
+      "spotifyUrl": "https://open.spotify.com/artist/2D66FABcMx1DcjVtrVAeHL",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_cc074998c0e9d799",
+      "name": "Rihanna",
+      "spotifyUrl": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_15bab85958ea957a",
+      "name": "Doja Cat",
+      "spotifyUrl": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_220ce9b820e3e4e4",
+      "name": "JENNIE",
+      "spotifyUrl": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_e32bf40e47d5c933",
+      "name": "Lily-Rose Depp",
+      "spotifyUrl": "https://open.spotify.com/artist/1pBLC0qVRTB5zVMuteQ9jJ",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_53708153752b6666",
+      "name": "The Neighbourhood",
+      "spotifyUrl": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh",
+      "websiteUrl": null
+    },
+    {
+      "id": "artist_0deb1355273d2383",
+      "name": "Arctic Monkeys",
+      "spotifyUrl": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH",
+      "websiteUrl": null
+    }
+  ],
+  "languages": [],
+  "genres": [],
+  "moods": [],
+  "sources": [
+    {
+      "id": "source_hadi_telegram",
+      "name": "Hadi on Telegram",
+      "type": "telegram",
+      "owner": null,
+      "url": "https://t.me/hadi_mostafayi2009"
+    }
+  ],
+  "trackSources": [],
+  "playlists": [
+    {
+      "id": "playlist_mixed_current_favorites",
+      "name": "Mixed • Current Favorites",
+      "platform": "spotify",
+      "owner": "Personal curation",
+      "url": "https://open.spotify.com/playlist/33CJ56Bl4vzLxVDGpRNuGY",
+      "trackIds": [
+        "track_c7a32181b2f96fe9",
+        "track_a82c5a8feefd514f",
+        "track_aa736144ef2b5dc1",
+        "track_b101d787fde93f57",
+        "track_92caa7cd192f8c46",
+        "track_c2034ac63aa9a360",
+        "track_3d46a624133a0b1d",
+        "track_da7946f11a5613e6",
+        "track_f7919dcb009e051f",
+        "track_417fe44640c11d87",
+        "track_24be92d7469476af",
+        "track_865194b6f3074bf4",
+        "track_b2fce644a391b8b5",
+        "track_5b4c37a24c751149",
+        "track_2870bfd45b9a7aba",
+        "track_3eb2db87df973bc3"
+      ]
+    },
+    {
+      "id": "playlist_dark_pop_night_drive",
+      "name": "Dark Pop • Night Drive",
+      "platform": "spotify",
+      "owner": "Personal curation",
+      "url": "https://open.spotify.com/playlist/7fTnvMVjMMEcY32rGFZjrf",
+      "trackIds": [
+        "track_c2034ac63aa9a360",
+        "track_da7946f11a5613e6",
+        "track_f7919dcb009e051f",
+        "track_56531814586659c0",
+        "track_fbb7ed9dd69300cb",
+        "track_4052eafe2d2465cd",
+        "track_6e6fe738b2410048",
+        "track_aea6ed3ea6c9d5f2",
+        "track_2c51be792192d932",
+        "track_5b55b04adf4e57f5",
+        "track_179236893b90cca4",
+        "track_08c79510b672f2a4",
+        "track_f492c64a6e95addf",
+        "track_db4b488fcad0374d",
+        "track_865194b6f3074bf4"
+      ]
+    }
+  ]
+}
